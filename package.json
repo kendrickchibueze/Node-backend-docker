@@ -1,12 +1,11 @@
 {
-
   "name": "server",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon index.js"
-
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon -L index.js"
   },
   "keywords": [],
   "author": "",
@@ -21,6 +20,5 @@
   },
   "devDependencies": {
     "concurrently": "^7.2.1"
-
-}
+  }
 }
